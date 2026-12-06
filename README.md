@@ -73,6 +73,26 @@ The LSTM achieved approximately an 18.3% lower test MAE and an 11.2% lower test 
 
 One limitation is that the baseline uses only the final-cycle feature vector, while the LSTM uses the full 30-cycle sequence. Therefore, this comparison provides a reference point but does not isolate the effect of the model architecture under identical inputs.
 
+## Results Visualizations
+
+The following visualizations summarize the LSTM model's training behavior and test performance.
+
+### Training and Validation Loss
+![Training and Validation Loss](results/training_validation_loss.png)
+
+### Training and Validation MAE
+![Training and Validation MAE](results/training_validation_mae.png)
+
+### Predicted vs. Actual RUL
+![Predicted vs. Actual RUL](results/predicted_vs_actual_rul.png)
+
+### Absolute Prediction Error
+![Absolute Prediction Error](results/absolute_prediction_error.png)
+
+### Baseline vs. LSTM MAE
+![Baseline vs. LSTM MAE](results/baseline_vs_lstm_mae.png)
+
+
 ## Repository Structure
 
 ```text
