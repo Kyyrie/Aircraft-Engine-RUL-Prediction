@@ -79,8 +79,20 @@ One limitation is that the baseline uses only the final-cycle feature vector, wh
 Aircraft-Engine-RUL-Prediction/
 │
 ├── README.md
+├── requirements.txt
+├── .gitignore
 │
-└── Milestone_C_Prototype_Implementation_Derrick_Owusu.ipynb
+├── notebooks/
+│   ├── README.md
+│   └── Milestone_C_Prototype_Implementation_Derrick_Owusu.ipynb
+│
+└── results/
+    ├── README.md
+    ├── training_validation_loss.png
+    ├── training_validation_mae.png
+    ├── predicted_vs_actual_rul.png
+    ├── absolute_prediction_error.png
+    └── baseline_vs_lstm_mae.png
 ```
 
 Additional project visualizations and supporting files may be added as the repository is organized.
